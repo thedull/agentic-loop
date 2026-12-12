@@ -50,3 +50,4 @@ check_cmd: ./evals/run_eval.sh --suite automations
 ## Revision log (deltas only — never regenerate this spec)
 
 - 2026-12-12 proposal: ADDED from the OFS alignment analysis.
+- 2026-12-12 talk-audit: MODIFIED proposed intake target. The talk demo (slides 69–71) shows the owner's platform is GitLab + OpenProject + OpenObserve, so the first intake adapter should be OpenProject (work packages), with GitHub Issues second. Production alerts are handled by spec 034. To confirm in grilling.

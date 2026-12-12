@@ -15,6 +15,10 @@ at a **file format for software factories**. This document does three things:
 It follows the method of [`osmani-audit.md`](osmani-audit.md): grade ourselves
 against an outside rubric, and adopt only what survives our own principles.
 
+Companion: [`talk-audit.md`](talk-audit.md) grades the same factory against
+the *Software Factories* talk, adds specs 030–037, and merges both sets into
+one ordered backlog (§3.3 there supersedes §3.2's order here).
+
 ---
 
 # Part 1 — The spec, analyzed
