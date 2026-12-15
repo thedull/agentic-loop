@@ -254,6 +254,9 @@ GitLab CI, **OpenProject** (epics, tasks), **OpenObserve** (alerts), **Flipt**
 
 ## 3.3 Merged backlog (recommended order)
 
+> Superseded 2026-12-15 by [`articles-2026-12-review.md`](articles-2026-12-review.md) §5,
+> which adds specs 038–040 and reorders the queue.
+
 | Order | Spec | Why here |
 |---|---|---|
 | 1 | **030** protected acceptance | Closes failure 3 and makes the demo honest. Small. Benchmarks depend on it |

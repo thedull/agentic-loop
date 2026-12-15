@@ -51,3 +51,4 @@ check_cmd: ./evals/run_eval.sh --suite scorers
 ## Revision log (deltas only — never regenerate this spec)
 
 - 2026-12-12 proposal: ADDED from the OFS alignment analysis.
+- 2026-12-15 articles-review: ADDED requirement — a production score is recorded only when two independent judge runs agree on the label; otherwise `inconclusive` (sponsored dim-factory piece cites AI-judge verdict flips of 7–17% on identical reruns). To confirm in grilling.

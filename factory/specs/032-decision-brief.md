@@ -48,3 +48,4 @@ check_cmd: ./evals/run_eval.sh --suite review-packet
 ## Revision log (deltas only — never regenerate this spec)
 
 - 2026-12-12 proposal: ADDED from the talk audit.
+- 2026-12-15 articles-review: MODIFIED — (1) the packet leads with the deterministic check ledger (ran / passed / failed / what was tried) and puts LLM verdicts last, labeled as opinions, to counter automation bias; (2) ADDED blast-radius evidence: static fan-in of touched functions, plus recent traffic/error share from OpenObserve when observability stack is on. Evidence for the human, never a merge verdict. To confirm in grilling.

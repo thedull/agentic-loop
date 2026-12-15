@@ -51,3 +51,4 @@ check_cmd: ./evals/run_eval.sh --suite outer-loop
 ## Revision log (deltas only — never regenerate this spec)
 
 - 2026-12-12 proposal: ADDED from the talk audit.
+- 2026-12-15 articles-review: ADDED — intake captures the regression evidence with the alert (stack, request, trace ids) instead of reconstructing it later, and scrubs PII/credentials before anything enters a spec, prompt, or the event log (Hud pattern, without Hud). To confirm in grilling.

@@ -49,3 +49,4 @@ check_cmd: ./evals/run_eval.sh --suite design-gate
 ## Revision log (deltas only — never regenerate this spec)
 
 - 2026-12-12 proposal: ADDED from the talk audit.
+- 2026-12-15 articles-review: MODIFIED — for medium/large the AGENT drafts the first program design and the human argues (Rensin: it tests the agent's understanding); the design records rejected alternatives and a per-file rationale; large specs run checks between vertical slices so the line stops at the slice that broke it (dim-factory "stop at the moment of the error"). To confirm in grilling.

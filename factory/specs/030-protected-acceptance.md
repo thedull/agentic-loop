@@ -50,3 +50,4 @@ check_cmd: ./evals/run_eval.sh --suite acceptance-lock
 ## Revision log (deltas only — never regenerate this spec)
 
 - 2026-12-12 proposal: ADDED from the talk audit.
+- 2026-12-15 articles-review: MODIFIED proposed procedure — run the acceptance tests as a SEPARATE interview after grilling, with the agent in a skeptical-grader persona ("how will we know this is done and correct?"), per Rensin's "Trust but verify" step. To confirm in grilling.
