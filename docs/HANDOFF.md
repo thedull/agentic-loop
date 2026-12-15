@@ -139,6 +139,7 @@ Dry-run: give the orchestrator a small task and watch plan → delegate → cons
 2. **Sol `--effort ultra`** uses the OpenAI Responses multi-agent beta (`OpenAI-Beta: responses_multi_agent=v1`); if an account lacks beta access the script says so and suggests `--effort max`.
 3. ~~High-fan-out/repeatable loops should graduate to a native workflow script — no workflow template ships yet.~~ **Closed 2026-07-14**: the factory ships this — `templates/workflows/factory.js` plus the `spec`/`build`/`review` skills, `scripts/lib/tracker.sh` (file state machine over `factory/specs/`, with a documented connector seam for future GitHub Issues/Jira backends), and `scripts/lib/usage_gate.sh` + `templates/statusline-usage.sh` (subscription-usage self-gating). See `docs/factory.md` (guide) and `docs/software-factory-analysis.md` (research). v2 roadmap lives in the guide: auto-merge babysitting, headless `--queue` mode, tracker adapters, `profile: hardened` tooling.
 4. The spawn-guard hook is opt-in and crude (60s window, count cap) — good enough as a runaway backstop, not a scheduler.
+5. **Specs 021–040 (2026-12-15): queued, not built.** Three outside-view audits produced 20 draft specs that await the owner's grilling, plus a pending deck-update task for after they're built. Start at [`HANDOFF-2026-12.md`](HANDOFF-2026-12.md).
 
 ## 10. Freshness / provenance
 
