@@ -116,7 +116,7 @@ region is detected and refused rather than quietly overwritten, and
 
 Full guide: [`docs/factory.md`](docs/factory.md) · research companion:
 [`docs/software-factory-analysis.md`](docs/software-factory-analysis.md) ·
-graded against an outside rubric:
+graded against outside rubrics:
 [`docs/osmani-audit.md`](docs/osmani-audit.md) — Addy Osmani's light/dark
 factories essay and his 24-skill catalog, versus what we actually built (four
 gaps, a ranked adoption backlog, and a specified-but-unbuilt dark merge lane) ·
@@ -132,7 +132,18 @@ behind most of them · does a cross-family adversary earn its cost?
 — all five raw GPT-5.6 Sol envelopes, verbatim and unreproducible: 19 findings,
 19 confirmed real, zero false positives, against code already green at 300+
 tests, plus where it was imprecise and how flat compares to Pro on identical
-input
+input · aligning with the first factory file format:
+[`docs/ofs-alignment.md`](docs/ofs-alignment.md) — Warp's Open Factory Spec,
+what it gets right, where our assurance model fills its gaps, and specs
+021–029 to conform without giving those up · graded against its author's own
+talk: [`docs/talk-audit.md`](docs/talk-audit.md) — the *Software Factories*
+failure ledger and six disciplines, a scorecard, and specs 030–037 · three
+December 2026 outside views:
+[`docs/articles-2026-12-review.md`](docs/articles-2026-12-review.md) —
+Rensin's Elephant-Goldfish Model, Hud's runtime intelligence and Sonar's dim
+factories, sorted into adopt or discard-for-now, specs 038–040, and the current
+backlog order. Every source behind specs 021–040 is listed in the research
+companion's §7.
 
 ## Observability & evals (opt-in)
 

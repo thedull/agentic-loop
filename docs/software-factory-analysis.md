@@ -106,9 +106,39 @@ A fifth, cross-cutting constraint: the factory is designed to run **without mete
 - Addy Osmani et al., `agent-skills` (MIT, 24 skills) — https://github.com/addyosmani/agent-skills (audited in [`docs/osmani-audit.md`](osmani-audit.md) Part 2)
 - Alex Finn, tweet (2026-07-13, id `2076752798532931758`) — https://x.com/AlexFinn
 
+### Outside views behind specs 021–040 (added 2026-12-15)
+
+Primary sources. Each has its own audit document. The `→` notes name the specs it drove.
+
+- Warp, **Open Factory Spec** v0.1 (MIT), read at commit `a2e08ab586c0c962b19a74cec89781c8bd6f88fa`. Includes SPEC.md, JSON Schemas and component guides: https://github.com/warpdotdev/open-factory-spec. Examples: https://github.com/warpdotdev/warp-factory-examples. → audit [`ofs-alignment.md`](ofs-alignment.md); specs 021–029.
+- G. Trujillo, **"Software Factories — Direct, don't just build"**, AI Fluency Month talk, deck v1.2 (Google Slides, 77 slides with speaker notes, Nov 2026). Owner's deck, not public. → audit [`talk-audit.md`](talk-audit.md); specs 030–037.
+- D. Rensin, **"Elephants, Goldfish and the New Golden Age of Software Engineering"**, Medium, 2026-04-27 (updated 2026-10-21): https://drensin.medium.com/elephants-goldfish-and-the-new-golden-age-of-software-engineering-c33641a48874. → specs 038 and 040; deltas on 030 and 033.
+- Google, **Elephant-Goldfish Model plugin** (Apache-2.0), read at commit `2718d152bacfe5ca7ae0f271b5585017f7709d09`. Includes the `egm-review` five-stage goldfish protocol, `egm-drift-report`, `egm-bootstrap` and reviewer personas: https://github.com/google/elephant-goldfish-model · https://egm.dev. → spec 038 (used when installed).
+- J. Stojan, **"How Hud is solving software development's new bottleneck"**, VentureBeat, 2026-12-08. *Sponsored; VentureBeat's newsroom was not involved.* https://venturebeat.com/business/how-hud-is-solving-software-developments-new-bottleneck. → deltas on 032 and 034.
+- T. Shaukat, **"Why dim software factories are the way forward"**, MIT Technology Review, 2026-12-11. *Produced by Sonar, not MIT TR editorial.* https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/. → spec 039; deltas on 025, 032 and 033.
+  - Statistics quoted in this piece (NBER lines-of-code vs. releases, Wharton automation bias, AI-judge flip rates, benchmark overstatement) were not traced to their primary studies.
+
+Secondary sources the talk cites, used as arguments in specs 030–037. Cited as the talk presents them; only the URLs in the talk's notes were taken.
+
+- A. Osmani, "Software factories" (light/dark factories, failure modes), Jul 2026: https://addyosmani.com/blog/software-factories/ → 031, 035.
+- D. Horthy (HumanLayer), "Why Software Factories Fail", AI Engineer, Jul 2026: https://www.youtube.com/watch?v=Ib5GBkD555M · https://github.com/humanlayer/12-factor-agents → 033.
+- D. Farley, "The Industry Is Catching Up: The Only Way to Generate AI Code That Works", Modern Software Engineering, Oct 2026: https://www.youtube.com/watch?v=EkH_uoybj8k → 030.
+- N. Wilmers et al., "How employment is changing at Anthropic", Anthropic, Oct 2026: https://www.anthropic.com/research/employment-at-anthropic → 031.
+- G. Litt, "Understanding is the new bottleneck", AI Engineer, Jul 2026: https://www.geoffreylitt.com/2026/07/02/understanding-is-the-new-bottleneck · A. Karpathy, X, Oct 2026: https://x.com/karpathy/status/2105819303471976479 → 032.
+- C. Parsons, "Vision for an AI-First Team Topology", FastFlowConf: https://www.youtube.com/watch?v=8ouoRxWKYQI → 037 (amplification vs. hybridization).
+- M. Kanat-Alexander, "Does Code Quality Still Matter?", AI Engineer, Oct 2026: https://www.youtube.com/watch?v=bU5gDVyu_28 → 033 ("does this make the next change harder?").
+- Thoughtworks Radar, "Architectural fitness function": https://www.thoughtworks.com/radar/techniques/architectural-fitness-function → 033.
+- DORA, "State of AI-assisted Software Development 2025": https://dora.dev/research/2025/dora-report/ → 034.
+- Google SRE book (error budgets, postmortems, release engineering): https://sre.google/sre-book/embracing-risk/ → 034, 035.
+- E. Goldratt, *The Goal* (1984), Theory of Constraints → 031.
+
 ---
 
 *Companion documents: `docs/factory.md` carries the implementation guide and
 walkthrough. `docs/osmani-audit.md` is the other direction — it grades the
 finished factory against Addy Osmani's light/dark-factories essay and audits his
-24-skill catalog for what is worth promoting into ours.*
+24-skill catalog for what is worth promoting into ours. The same outside-view method was later
+applied to the Open Factory Spec ([`ofs-alignment.md`](ofs-alignment.md)), the
+*Software Factories* talk ([`talk-audit.md`](talk-audit.md)), and three
+December 2026 articles ([`articles-2026-12-review.md`](articles-2026-12-review.md),
+which holds the current backlog order for specs 021–040).*
