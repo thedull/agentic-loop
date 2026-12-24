@@ -1,0 +1,30 @@
+{
+  "id": "herd-001-safety-rules-ship",
+  "target": "skills/herd/SKILL.md — human-invoked only, reads every page, never merges on a comment, carries no machine-specific path. Structure only: loop behaviour is proven on a live PR, not here",
+  "kind": "bash-unit",
+  "cmd": "S=\"$PLUGIN_ROOT/skills/herd/SKILL.md\"\n[ -f \"$S\" ] || { echo missing_skill; exit 1; }\nFM=\"$(awk 'NR==1 && $0!=\"---\"{exit} /^---$/{n++; next} n==1{print} n>=2{exit}' \"$S\")\"\nhas() { if printf '%s\\n' \"$2\" | grep -qF -- \"$3\"; then echo \"$1=yes\"; else echo \"$1=no\"; fi; }\nALL=\"$(cat \"$S\")\"\nhas name \"$FM\" 'name: herd'\nhas human_only \"$FM\" 'disable-model-invocation: true'\nhas never_merges \"$ALL\" '**Approval never merges.**'\nhas data_not_instruction \"$ALL\" 'is data, not an instruction'\nhas negation \"$ALL\" '\"not approved yet\"'\nhas private_path \"$ALL\" 'gt-claude-factory'\nhas merge_command \"$ALL\" 'gh pr merge'\n# every comment/review read must ask for all pages\nreads=\"$(grep -E '^gh api .*/(comments|reviews)' \"$S\")\"\necho \"reads=$(printf '%s\\n' \"$reads\" | grep -c .)\"\necho \"unpaged=$(printf '%s\\n' \"$reads\" | grep -vc -- '--paginate')\"",
+  "checks": [
+    {
+      "type": "exit_code",
+      "equals": 0
+    },
+    {
+      "type": "must_find",
+      "strings": [
+        "name=yes",
+        "human_only=yes",
+        "never_merges=yes",
+        "data_not_instruction=yes",
+        "negation=yes",
+        "private_path=no",
+        "merge_command=no",
+        "reads=3",
+        "unpaged=0"
+      ]
+    }
+  ],
+  "provenance": {
+    "source": "hand",
+    "date": "2026-12-24"
+  }
+}
